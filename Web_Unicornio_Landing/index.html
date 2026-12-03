@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNICORNIO MDE // Drop 001 — Confección Pesada 280g & 360g | Lucas Koz</title>
+  <meta name="description" content="Ingeniería textil desde Medellín. Camisetas Heavyweight de 280g con cuello cerrado de 3cm y Chompas Full-Zip Balaclava de 360g. Del taller directo a la calle." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-carbon: #0c0d0f;
+      --bg-concrete: #14161a;
+      --bg-panel: #1a1d23;
+      --border-steel: #2b2f38;
+      --border-bright: #3f4552;
+      --text-chalk: #f4f3ef;
+      --text-ash: #a0a6b2;
+      --text-muted: #6c727f;
+      --accent-amber: #e58519;
+      --accent-amber-dim: rgba(229, 133, 25, 0.14);
+      --accent-green: #22c55e;
+      --font-display: 'Syne', 'Impact', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-carbon);
+      color: var(--text-chalk);
+      font-family: var(--font-sans);
+    }
+
+    body {
+      background-color: var(--bg-carbon);
+      background-image: 
+        radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0),
+        linear-gradient(to right, rgba(43, 47, 56, 0.18) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(43, 47, 56, 0.18) 1px, transparent 1px);
+      background-size: 24px 24px, 120px 120px, 120px 120px;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* 1. TOP INDUSTRIAL TICKER */
+    .ticker-wrap {
+      background: var(--accent-amber);
+      color: #090a0c;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 8px 0;
+      border-bottom: 1px solid #000;
+      position: relative;
+      z-index: 60;
+    }
+
+    .ticker-move {
+      display: inline-block;
+      animation: ticker 28s linear infinite;
+    }
+
+    .ticker-move span {
+      margin: 0 28px;
+    }
+
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* 2. STICKY TECHNICAL NAVBAR */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(12, 13, 15, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .nav-container {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      gap: 16px;
+    }
+
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-chalk);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 3px 7px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-steel);
+      color: var(--accent-amber);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-ash);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-amber);
+    }
+
+    .nav-status {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-chalk);
+      background: var(--bg-concrete);
+      border: 1px solid var(--border-steel);
+      padding: 6px 11px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      box-shadow: 0 0 8px var(--accent-green);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .btn-nav {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 9px 16px;
+      background: var(--text-chalk);
+      color: var(--bg-carbon);
+      border: 1px solid var(--text-chalk);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-nav:hover {
+      background: var(--accent-amber);
+      border-color: var(--accent-amber);
+      color: #090a0c;
+    }
+
+    /* LAYOUT CONTAINERS */
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section-header {
+      border-bottom: 1px solid var(--border-steel);
+      padding-bottom: 20px;
+      margin-bottom: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    .section-index {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent-amber);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.05;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .section-meta {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-ash);
+      max-width: 420px;
+    }
+
+    /* 3. HERO SECTION */
+    .hero {
+      padding: 40px 0 72px;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+    }
+
+    .hero-content {
+      padding: clamp(24px, 4.5vw, 56px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid var(--border-steel);
+    }
+
+    .tech-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent-amber);
+      background: var(--accent-amber-dim);
+      border: 1px solid rgba(229, 133, 25, 0.35);
+      padding: 6px 12px;
+      width: fit-content;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4.6vw, 3.9rem);
+      font-weight: 800;
+      line-height: 0.98;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero-title .highlight {
+      color: var(--accent-amber);
+      display: inline-block;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.25vw, 1.14rem);
+      color: var(--text-ash);
+      max-width: 580px;
+      margin-bottom: 28px;
+      line-height: 1.65;
+    }
+
+    .hero-specs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--border-steel);
+      border-left: 1px solid var(--border-steel);
+      margin-bottom: 32px;
+    }
+
+    .spec-box {
+      padding: 14px 16px;
+      border-right: 1px solid var(--border-steel);
+      border-bottom: 1px solid var(--border-steel);
+      background: rgba(12, 13, 15, 0.55);
+    }
+
+    .spec-num {
+      font-family: var(--font-mono);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-chalk);
+      display: block;
+    }
+
+    .spec-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 16px 26px;
+      background: var(--accent-amber);
+      color: #090a0c;
+      border: 1px solid var(--accent-amber);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: #f59e0b;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(229, 133, 25, 0.25);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      padding: 16px 22px;
+      background: transparent;
+      color: var(--text-chalk);
+      border: 1px solid var(--border-bright);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text-chalk);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 540px;
+      background: #090a0c;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-img-main {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      filter: contrast(1.04);
+      flex: 1;
+    }
+
+    .hero-overlay-card {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      background: rgba(12, 13, 15, 0.9);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-bright);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .overlay-thumb {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border: 1px solid var(--border-steel);
+      flex-shrink: 0;
+    }
+
+    .overlay-info {
+      flex: 1;
+    }
+
+    .overlay-code {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--accent-amber);
+      display: block;
+    }
+
+    .overlay-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text-chalk);
+    }
+
+    .overlay-sub {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-ash);
+    }
+
+    /* 4. ENGINEERING COMPARISON SECTION */
+    .engineering {
+      padding: 76px 0;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .eng-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .eng-visual-panel {
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .eng-visual-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-steel);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-ash);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .eng-visual-img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+    }
+
+    .eng-visual-caption {
+      padding: 16px 18px;
+      border-top: 1px solid var(--border-steel);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-ash);
+      background: var(--bg-panel);
+    }
+
+    .comparison-table {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .comp-card {
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+      padding: 24px;
+    }
+
+    .comp-card.unicornio-standard {
+      border-color: var(--accent-amber);
+      background: linear-gradient(180deg, rgba(229, 133, 25, 0.07) 0%, rgba(20, 22, 26, 0.95) 100%);
+      position: relative;
+    }
+
+    .comp-badge {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .comp-badge.bad {
+      background: rgba(239, 68, 68, 0.14);
+      color: #f87171;
+      border: 1px solid rgba(239, 68, 68, 0.3);
+    }
+
+    .comp-badge.good {
+      background: var(--accent-amber);
+      color: #090a0c;
+    }
+
+    .comp-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .comp-list {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+    }
+
+    .comp-list li {
+      font-size: 0.92rem;
+      color: var(--text-ash);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .comp-list li strong {
+      color: var(--text-chalk);
+    }
+
+    .comp-icon {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* 5. DROP 001 INTERACTIVE CONFIGURATOR */
+    .catalog {
+      padding: 76px 0;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-bottom: 32px;
+    }
+
+    .product-card {
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-topbar {
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--border-steel);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      background: var(--bg-panel);
+    }
+
+    .product-code {
+      color: var(--accent-amber);
+      font-weight: 700;
+    }
+
+    .product-stock {
+      color: var(--accent-green);
+    }
+
+    .product-gallery {
+      position: relative;
+      background: #08090b;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .product-main-img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+      object-position: center;
+      transition: opacity 0.2s ease;
+    }
+
+    .gallery-thumbs {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      display: flex;
+      gap: 8px;
+      background: rgba(12, 13, 15, 0.85);
+      padding: 6px;
+      border: 1px solid var(--border-bright);
+    }
+
+    .thumb-btn {
+      width: 48px;
+      height: 48px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      padding: 0;
+      background: none;
+      overflow: hidden;
+    }
+
+    .thumb-btn.active {
+      border-color: var(--accent-amber);
+    }
+
+    .thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gramaje-float {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(12, 13, 15, 0.9);
+      border: 1px solid var(--border-bright);
+      padding: 6px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-chalk);
+    }
+
+    .product-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .product-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .product-name {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .price-block {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .price-current {
+      font-family: var(--font-mono);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      display: block;
+    }
+
+    .price-old {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+
+    .product-desc {
+      font-size: 0.92rem;
+      color: var(--text-ash);
+      margin-bottom: 18px;
+    }
+
+    .tech-specs-mini {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .tech-chip {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      padding: 4px 9px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-steel);
+      color: var(--text-chalk);
+    }
+
+    /* SELECTORS */
+    .config-group {
+      margin-bottom: 18px;
+    }
+
+    .config-label {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      color: var(--text-ash);
+      margin-bottom: 8px;
+    }
+
+    .config-label strong {
+      color: var(--text-chalk);
+    }
+
+    .color-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .color-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      background: var(--bg-carbon);
+      border: 1px solid var(--border-steel);
+      color: var(--text-ash);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .color-btn.active {
+      border-color: var(--accent-amber);
+      color: var(--text-chalk);
+      background: var(--accent-amber-dim);
+    }
+
+    .swatch-circle {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .size-options {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .size-btn {
+      padding: 10px 0;
+      text-align: center;
+      background: var(--bg-carbon);
+      border: 1px solid var(--border-steel);
+      color: var(--text-ash);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .size-btn.active {
+      border-color: var(--accent-amber);
+      background: var(--accent-amber);
+      color: #090a0c;
+    }
+
+    .order-summary-line {
+      background: var(--bg-carbon);
+      border: 1px dashed var(--border-bright);
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-ash);
+      margin-bottom: 14px;
+    }
+
+    .order-summary-line strong {
+      color: var(--accent-amber);
+    }
+
+    .btn-whatsapp-order {
+      width: 100%;
+      padding: 16px 20px;
+      background: var(--text-chalk);
+      color: #090a0c;
+      border: 1px solid var(--text-chalk);
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-whatsapp-order:hover {
+      background: var(--accent-amber);
+      border-color: var(--accent-amber);
+    }
+
+    /* COMBO BANNER */
+    .combo-banner {
+      border: 1px solid var(--accent-amber);
+      background: linear-gradient(90deg, rgba(229, 133, 25, 0.12) 0%, rgba(20, 22, 26, 0.96) 65%);
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .combo-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .combo-info p {
+      font-size: 0.92rem;
+      color: var(--text-ash);
+    }
+
+    .combo-price-tag {
+      font-family: var(--font-mono);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+    }
+
+    /* SIZE GUIDE ACCORDION */
+    .size-guide-box {
+      margin-top: 24px;
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+      padding: 20px 24px;
+    }
+
+    .size-guide-title {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--accent-amber);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .size-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+
+    .size-table th, .size-table td {
+      border: 1px solid var(--border-steel);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    .size-table th {
+      background: var(--bg-panel);
+      color: var(--text-chalk);
+    }
+
+    .size-table td {
+      color: var(--text-ash);
+    }
+
+    /* 6. LOOKBOOK / WORKSHOP PROCESS */
+    .lookbook {
+      padding: 76px 0;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .look-item {
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .look-item img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .look-item:hover img {
+      transform: scale(1.03);
+    }
+
+    .look-caption {
+      padding: 12px 14px;
+      border-top: 1px solid var(--border-steel);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      display: flex;
+      justify-content: space-between;
+      background: var(--bg-panel);
+    }
+
+    .look-step {
+      color: var(--accent-amber);
+      font-weight: 700;
+    }
+
+    /* 7. FAQ & FOOTER */
+    .faq-section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .faq-card {
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+      padding: 22px;
+    }
+
+    .faq-q {
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text-chalk);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .faq-a {
+      font-size: 0.88rem;
+      color: var(--text-ash);
+    }
+
+    .footer {
+      padding: 48px 0 64px;
+      background: #08090b;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      border-top: 1px solid var(--border-steel);
+      padding-top: 28px;
+    }
+
+    .eidolon-seal {
+      color: var(--text-ash);
+      padding: 6px 12px;
+      border: 1px solid var(--border-steel);
+      background: var(--bg-concrete);
+    }
+
+    /* FLOATING WHATSAPP BAR FOR MOBILE */
+    .floating-wa {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 80;
+      background: #25D366;
+      color: #07130b;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 12px 18px;
+      border: 1px solid #128C7E;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .eng-layout,
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-content {
+        border-right: none;
+        border-bottom: 1px solid var(--border-steel);
+      }
+      .lookbook-grid,
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. TOP INDUSTRIAL TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-move">
+      <span>UNICORNIO MDE // DROP 001 EN CORTE</span>
+      <span>•</span>
+      <span>ALGODÓN PEINADO 280G &amp; FRANELA PESADA 360G</span>
+      <span>•</span>
+      <span>CUELLO CERRADO ACANALADO DE 3.0 CM</span>
+      <span>•</span>
+      <span>CONFECCIÓN LOCAL INDEPENDIENTE — MEDELLÍN, COLOMBIA</span>
+      <span>•</span>
+      <span>RESERVA DIRECTA SIN INTERMEDIARIOS</span>
+      <span>•</span>
+      <span>UNICORNIO MDE // DROP 001 EN CORTE</span>
+      <span>•</span>
+      <span>ALGODÓN PEINADO 280G &amp; FRANELA PESADA 360G</span>
+      <span>•</span>
+      <span>CUELLO CERRADO ACANALADO DE 3.0 CM</span>
+    </div>
+  </div>
+
+  <!-- 2. STICKY TECHNICAL NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand-block">
+        <a href="#" class="brand-logo">
+          UNICORNIO <span class="brand-tag">MDE // DROP 001</span>
+        </a>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#ingenieria">01. INGENIERÍA 280G</a>
+        <a href="#drop001">02. CATÁLOGO DROP 001</a>
+        <a href="#medidas">03. GUÍA DE TALLAS</a>
+        <a href="#taller">04. EL TALLER</a>
+      </nav>
+
+      <div class="nav-status">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>LOTE 001 ABIERTO</span>
+        </div>
+        <a href="#drop001" class="btn-nav">APARTAR PRENDA ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div>
+            <div class="tech-stamp">
+              <span>EXPEDIENTE TEXTIL // LUCAS KOZ (@lucaskoz_)</span>
+            </div>
+            <h1 class="hero-title">
+              ROPA PESADA QUE DURA AÑOS, <span class="highlight">NO TRES LAVADAS.</span>
+            </h1>
+            <p class="hero-lead">
+              En Medellín sobran marcas vendiendo tela delgada de 150 gramos a precio de lujo. En el taller de <strong>Unicornio</strong> cortamos <strong>algodón peinado de 280g</strong> y <strong>franela perchada de 360g</strong> con cuello cerrado de 3 cm. Estructura real que arma los hombros y resiste el uso diario.
+            </p>
+          </div>
+
+          <div>
+            <div class="hero-specs">
+              <div class="spec-box">
+                <span class="spec-num">280 GSM</span>
+                <span class="spec-label">Camiseta Heavyweight</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-num">360 GSM</span>
+                <span class="spec-label">Chompa Full-Zip Balaclava</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-num">3.0 CM</span>
+                <span class="spec-label">Cuello Rib Indeformable</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-num">100% MDE</span>
+                <span class="spec-label">Taller Propio · Sin Intermediarios</span>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#drop001" class="btn-primary">CONFIGURAR MI PEDIDO (DROP 001) →</a>
+              <a href="#ingenieria" class="btn-secondary">VER PRUEBA DE GRAMAJE</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/03_taller_unicornio.jpg" alt="Lucas Koz en el taller de confección de Unicornio Medellín" class="hero-img-main" />
+          <div class="hero-overlay-card">
+            <img src="assets/08_chompa_balaclava_detalle_carrusel.jpg" alt="Detalle Chompa Balaclava 360g" class="overlay-thumb" />
+            <div class="overlay-info">
+              <span class="overlay-code">MESA DE CORTE // MEDELLÍN 06°12'N</span>
+              <div class="overlay-title">Camiseta 280g ($78k) &amp; Chompa Balaclava 360g ($130k)</div>
+              <div class="overlay-sub">Producción por lotes limitados. Envío directo desde el taller.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ENGINEERING COMPARISON (150G VS 280G/360G) -->
+  <section id="ingenieria" class="engineering">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-index">01 // AUDITORÍA FÍSICA DE MATERIALES</span>
+          <h2 class="section-title">POR QUÉ LA ROPA COMERCIAL SE DEFORMA</h2>
+        </div>
+        <p class="section-meta">
+          La diferencia entre una prenda que envejece con carácter y un trapo que cede al segundo lavado está en la densidad del tejido por metro cuadrado (GSM) y la tensión del cuello.
+        </p>
+      </div>
+
+      <div class="eng-layout">
+        <div class="eng-visual-panel">
+          <div class="eng-visual-header">
+            <span>FIG 01. COMPARATIVA DE CUELLO Y DENSIDAD TEXTIL</span>
+            <span>ESCALA REAL 1:1</span>
+          </div>
+          <img src="assets/11_carrusel_slide4_comparativa_cuello_textil.jpg" alt="Comparativa cuello acanalado 3cm Unicornio vs camiseta comercial" class="eng-visual-img" />
+          <div class="eng-visual-caption">
+            <strong>IZQUIERDA / ESTÁNDAR UNICORNIO:</strong> Rib cerrado de 3.0 cm con doble pespunte industrial y tejido cerrado de 280g/m². No se ondula ni pierde tensión.
+          </div>
+        </div>
+
+        <div class="comparison-table">
+          <div class="comp-card">
+            <span class="comp-badge bad">DESCARTE // MODA RÁPIDA &amp; MALL ($120.000+ COP)</span>
+            <h3 class="comp-title">LA CAMISETA PROMEDIO DE 140G – 150G</h3>
+            <ul class="comp-list">
+              <li>
+                <span class="comp-icon" style="color:#f87171;">[×]</span>
+                <span><strong>Tela liviana que se transparenta:</strong> Tejido suelto de 150g que pierde caída apenas entra a la lavadora.</span>
+              </li>
+              <li>
+                <span class="comp-icon" style="color:#f87171;">[×]</span>
+                <span><strong>Cuello flojo de 1.2 cm:</strong> Sin memoria elástica; a la tercera postura queda abierto y deformado.</span>
+              </li>
+              <li>
+                <span class="comp-icon" style="color:#f87171;">[×]</span>
+                <span><strong>Sobreprecio de intermediarios:</strong> Pagas el arriendo del centro comercial y la pauta, no el algodón.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="comp-card unicornio-standard">
+            <span class="comp-badge good">ESTÁNDAR DE TALLER // UNICORNIO DROP 001</span>
+            <h3 class="comp-title">ARQUITECTURA TEXTIL 280G &amp; 360G</h3>
+            <ul class="comp-list">
+              <li>
+                <span class="comp-icon" style="color:var(--accent-amber);">[✓]</span>
+                <span><strong>Algodón Peinado 280g/m² (Camiseta):</strong> Cuerpo denso, opaco y fresco que estructura los hombros con caída <em>boxy drop-shoulder</em>.</span>
+              </li>
+              <li>
+                <span class="comp-icon" style="color:var(--accent-amber);">[✓]</span>
+                <span><strong>Cuello Acanalado Cerrado de 3.0 cm:</strong> Abraza la base del cuello con firmeza industrial lavada tras lavada.</span>
+              </li>
+              <li>
+                <span class="comp-icon" style="color:var(--accent-amber);">[✓]</span>
+                <span><strong>Franela Pesada 360g/m² (Chompa Balaclava):</strong> Cierre metálico completo hasta la capucha para el frío nocturno o la lluvia de Medellín.</span>
+              </li>
+              <li>
+                <span class="comp-icon" style="color:var(--accent-amber);">[✓]</span>
+                <span><strong>Precio honesto de taller:</strong> Camiseta a <strong>$78.000 COP</strong> y Chompa en preventa a <strong>$130.000 COP</strong>.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. DROP 001 CATALOG & INTERACTIVE WHATSAPP CONFIGURATOR -->
+  <section id="drop001" class="catalog">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-index">02 // VITRINA INTERACTIVA DE RESERVA</span>
+          <h2 class="section-title">DROP 001 — SELECCIONA COLOR Y TALLA</h2>
+        </div>
+        <p class="section-meta">
+          Elige las especificaciones de tu prenda. Al pulsar el botón de reserva, se abrirá nuestro WhatsApp directo con tu pedido exacto listo para confirmar envío.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <!-- PRODUCT 01: CAMISETA HEAVYWEIGHT 280G -->
+        <article class="product-card" id="card-tee">
+          <div class="product-topbar">
+            <span class="product-code">PIEZA 01 // REF: UNI-TEE-280</span>
+            <span class="product-stock">● DISPONIBLE EN TALLER</span>
+          </div>
+
+          <div class="product-gallery">
+            <span class="gramaje-float">280 GSM · CUELLO 3CM</span>
+            <img id="tee-main-img" src="assets/09_camiseta_heavyweight_espalda.jpg" alt="Camiseta Heavyweight 280g Unicornio" class="product-main-img" />
+            <div class="gallery-thumbs">
+              <button type="button" class="thumb-btn active" onclick="switchImage('tee-main-img', 'assets/09_camiseta_heavyweight_espalda.jpg', this)">
+                <img src="assets/09_camiseta_heavyweight_espalda.jpg" alt="Vista espalda caída hombro" />
+              </button>
+              <button type="button" class="thumb-btn" onclick="switchImage('tee-main-img', 'assets/01_hero_provenza.jpg', this)">
+                <img src="assets/01_hero_provenza.jpg" alt="Vista frente Provenza" />
+              </button>
+              <button type="button" class="thumb-btn" onclick="switchImage('tee-main-img', 'assets/11_carrusel_slide4_comparativa_cuello_textil.jpg', this)">
+                <img src="assets/11_carrusel_slide4_comparativa_cuello_textil.jpg" alt="Detalle cuello 3cm" />
+              </button>
+            </div>
+          </div>
+
+          <div class="product-body">
+            <div>
+              <div class="product-header-row">
+                <h3 class="product-name">Camiseta Heavyweight 280g</h3>
+                <div class="price-block">
+                  <span class="price-current">$78.000 COP</span>
+                  <span class="price-old">Comercial: $125.000</span>
+                </div>
+              </div>
+
+              <p class="product-desc">
+                Corte <em>regular-oversized</em> con hombro caído arquitectónico. Confeccionada en algodón 100% peinado de 280 gramos y cuello rib cerrado de 3 cm con doble costura de seguridad.
+              </p>
+
+              <div class="tech-specs-mini">
+                <span class="tech-chip">100% Algodón Peinado 280g</span>
+                <span class="tech-chip">Cuello Rib 3.0 cm</span>
+                <span class="tech-chip">Pre-lavado Cero Encogimiento</span>
+              </div>
+
+              <!-- COLOR SELECTOR -->
+              <div class="config-group">
+                <div class="config-label">
+                  <span>1. SELECCIONA COLOR:</span>
+                  <strong id="tee-color-label">Washed Black (Negro Lavado)</strong>
+                </div>
+                <div class="color-options" id="tee-colors">
+                  <button type="button" class="color-btn active" data-color="Washed Black (Negro Lavado)" onclick="selectColor('tee', this)">
+                    <span class="swatch-circle" style="background:#18191c;"></span>
+                    Washed Black
+                  </button>
+                  <button type="button" class="color-btn" data-color="Chalk White (Blanco Tiza)" onclick="selectColor('tee', this)">
+                    <span class="swatch-circle" style="background:#eceae2;"></span>
+                    Chalk White
+                  </button>
+                  <button type="button" class="color-btn" data-color="Charcoal Grey (Gris Carbón)" onclick="selectColor('tee', this)">
+                    <span class="swatch-circle" style="background:#3e424b;"></span>
+                    Charcoal Grey
+                  </button>
+                </div>
+              </div>
+
+              <!-- SIZE SELECTOR -->
+              <div class="config-group">
+                <div class="config-label">
+                  <span>2. SELECCIONA TALLA:</span>
+                  <strong id="tee-size-label">Talla L (Fit Oversized Estructurado)</strong>
+                </div>
+                <div class="size-options" id="tee-sizes">
+                  <button type="button" class="size-btn" data-size="S" onclick="selectSize('tee', this)">S</button>
+                  <button type="button" class="size-btn" data-size="M" onclick="selectSize('tee', this)">M</button>
+                  <button type="button" class="size-btn active" data-size="L" onclick="selectSize('tee', this)">L</button>
+                  <button type="button" class="size-btn" data-size="XL" onclick="selectSize('tee', this)">XL</button>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="order-summary-line" id="tee-summary">
+                RESUMEN: <strong>Camiseta Heavyweight 280g</strong> · Washed Black (Negro Lavado) · Talla <strong>L</strong> · <strong>$78.000 COP</strong>
+              </div>
+              <a id="tee-wa-link" href="#" target="_blank" rel="noopener" class="btn-whatsapp-order">
+                <span>APARTAR CAMISETA POR WHATSAPP</span>
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 02: CHOMPA FULL-ZIP BALACLAVA 360G -->
+        <article class="product-card" id="card-hoodie">
+          <div class="product-topbar">
+            <span class="product-code">PIEZA 02 // REF: UNI-HD-360</span>
+            <span class="product-stock" style="color:var(--accent-amber);">● PREVENTA LOTE 001 (-33%)</span>
+          </div>
+
+          <div class="product-gallery">
+            <span class="gramaje-float">360 GSM · FULL-ZIP BALACLAVA</span>
+            <img id="hoodie-main-img" src="assets/lucas_balaclava_frontal_cerrada_calle.jpg" alt="Chompa Full-Zip Balaclava 360g Unicornio" class="product-main-img" />
+            <div class="gallery-thumbs">
+              <button type="button" class="thumb-btn active" onclick="switchImage('hoodie-main-img', 'assets/lucas_balaclava_frontal_cerrada_calle.jpg', this)">
+                <img src="assets/lucas_balaclava_frontal_cerrada_calle.jpg" alt="Frente cerrada hasta la nariz con bordado Unicornio" />
+              </button>
+              <button type="button" class="thumb-btn" onclick="switchImage('hoodie-main-img', 'assets/lucas_balaclava_abierta_pecho_provenza.jpg', this)">
+                <img src="assets/lucas_balaclava_abierta_pecho_provenza.jpg" alt="Abierta al pecho en Provenza" />
+              </button>
+              <button type="button" class="thumb-btn" onclick="switchImage('hoodie-main-img', 'assets/21_story_taller_chompa_terminada_cierre.jpg', this)">
+                <img src="assets/21_story_taller_chompa_terminada_cierre.jpg" alt="En gancho en el taller de Unicornio" />
+              </button>
+            </div>
+          </div>
+
+          <div class="product-body">
+            <div>
+              <div class="product-header-row">
+                <h3 class="product-name">Chompa Full-Zip Balaclava 360g</h3>
+                <div class="price-block">
+                  <span class="price-current">$130.000 COP</span>
+                  <span class="price-old">Precio Reg: $195.000</span>
+                </div>
+              </div>
+
+              <p class="product-desc">
+                Franela pesada perchada de 320g–360g/m² con una sola cremallera metálica #8 que sube hasta el puente de la nariz (modo balaclava sin cordones) y bordado blanco de 4.5 cm del unicornio encabritado en el pecho izquierdo.
+              </p>
+
+              <div class="tech-specs-mini">
+                <span class="tech-chip">Franela Perchada 360g</span>
+                <span class="tech-chip">Cierre #8 Hasta Puente Nasal</span>
+                <span class="tech-chip">Bordado Unicornio Blanco 4.5cm</span>
+              </div>
+
+              <!-- COLOR SELECTOR -->
+              <div class="config-group">
+                <div class="config-label">
+                  <span>1. COLOR OFICIAL DEL LOTE:</span>
+                  <strong id="hoodie-color-label">Washed Charcoal Black (#202225)</strong>
+                </div>
+                <div class="color-options" id="hoodie-colors">
+                  <button type="button" class="color-btn active" data-color="Washed Charcoal Black (#202225)" onclick="selectColor('hoodie', this)">
+                    <span class="swatch-circle" style="background:#202225;"></span>
+                    Washed Charcoal Black (Único Color Oficial)
+                  </button>
+                </div>
+              </div>
+
+              <!-- SIZE SELECTOR -->
+              <div class="config-group">
+                <div class="config-label">
+                  <span>2. SELECCIONA TALLA:</span>
+                  <strong id="hoodie-size-label">Talla L (Fit Boxy Pesado)</strong>
+                </div>
+                <div class="size-options" id="hoodie-sizes">
+                  <button type="button" class="size-btn" data-size="S" onclick="selectSize('hoodie', this)">S</button>
+                  <button type="button" class="size-btn" data-size="M" onclick="selectSize('hoodie', this)">M</button>
+                  <button type="button" class="size-btn active" data-size="L" onclick="selectSize('hoodie', this)">L</button>
+                  <button type="button" class="size-btn" data-size="XL" onclick="selectSize('hoodie', this)">XL</button>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="order-summary-line" id="hoodie-summary">
+                RESUMEN: <strong>Chompa Full-Zip Balaclava 360g</strong> · Washed Black (Negro Carbón) · Talla <strong>L</strong> · <strong>$130.000 COP</strong>
+              </div>
+              <a id="hoodie-wa-link" href="#" target="_blank" rel="noopener" class="btn-whatsapp-order">
+                <span>RESERVAR CHOMPA EN PREVENTA</span>
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- COMBO FULL DROP 001 BANNER -->
+      <div class="combo-banner">
+        <div class="combo-info">
+          <span class="section-index" style="margin-bottom:4px;">PACK COMPLETO DE TALLER // LOTE 001</span>
+          <h3>COMBO DROP 001: CAMISETA 280G + CHOMPA BALACLAVA 360G</h3>
+          <p>Lleva las dos piezas insignias del primer corte con tus colores y tallas seleccionadas arriba.</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:20px; flex-wrap:wrap;">
+          <div>
+            <span class="price-old" style="display:block;">Separadas: $208.000 COP</span>
+            <span class="combo-price-tag">$198.000 COP</span>
+          </div>
+          <a id="combo-wa-link" href="#" target="_blank" rel="noopener" class="btn-primary">
+            APARTAR COMBO COMPLETO EN WHATSAPP →
+          </a>
+        </div>
+      </div>
+
+      <!-- SIZE GUIDE -->
+      <div id="medidas" class="size-guide-box">
+        <div class="size-guide-title">// FICHA DE MEDIDAS EN CENTÍMETROS (CORTE BOXY REGULAR-OVERSIZED)</div>
+        <table class="size-table">
+          <thead>
+            <tr>
+              <th>TALLA</th>
+              <th>ANCHO DE PECHO</th>
+              <th>LARGO TOTAL</th>
+              <th>ESTATURA RECOMENDADA</th>
+              <th>AJUSTE / SILUETA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>S</strong></td>
+              <td>55 cm</td>
+              <td>70 cm</td>
+              <td>1.62m – 1.70m</td>
+              <td>Relajado con hombro caído limpio</td>
+            </tr>
+            <tr>
+              <td><strong>M</strong></td>
+              <td>58 cm</td>
+              <td>72 cm</td>
+              <td>1.70m – 1.77m</td>
+              <td>Boxy estructurado estándar</td>
+            </tr>
+            <tr>
+              <td><strong>L (Lucas Fit)</strong></td>
+              <td>61 cm</td>
+              <td>75 cm</td>
+              <td>1.77m – 1.84m</td>
+              <td>Oversized arquitectónico de calle</td>
+            </tr>
+            <tr>
+              <td><strong>XL</strong></td>
+              <td>64 cm</td>
+              <td>78 cm</td>
+              <td>1.84m – 1.92m+</td>
+              <td>Amplitud máxima de peso completo</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. WORKSHOP & STREET LOOKBOOK -->
+  <section id="taller" class="lookbook">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-index">03 // BITÁCORA DE OFICIO Y CALLE</span>
+          <h2 class="section-title">DEL TALLER EN MEDELLÍN AL ASFALTO</h2>
+        </div>
+        <p class="section-meta">
+          No compramos básicos genéricos para estamparles un logo. Diseñamos la moldería desde cero sobre nuestra propia mesa de corte.
+        </p>
+      </div>
+
+      <div class="lookbook-grid">
+        <div class="look-item">
+          <img src="assets/09_story_mesa_patronaje_taller.jpg" alt="Mesa de patronaje y corte Unicornio" />
+          <div class="look-caption">
+            <span class="look-step">FASE 01 // MOLDERÍA</span>
+            <span>Trazado Boxy Drop-Shoulder</span>
+          </div>
+        </div>
+
+        <div class="look-item">
+          <img src="assets/14_story_taller_maquina_coser.jpg" alt="Máquina de coser industrial taller Unicornio" />
+          <div class="look-caption">
+            <span class="look-step">FASE 02 // CONFECCIÓN</span>
+            <span>Costura Reforzada &amp; Rib 3.0 cm</span>
+          </div>
+        </div>
+
+        <div class="look-item">
+          <img src="assets/21_story_taller_chompa_terminada_cierre.jpg" alt="Herraje metálico chompa 360g" />
+          <div class="look-caption">
+            <span class="look-step">FASE 03 // HERRAJE</span>
+            <span>Cierre Metálico Full-Zip 360g</span>
+          </div>
+        </div>
+
+        <div class="look-item">
+          <img src="assets/04_cuerpo_completo_calle.jpg" alt="Lucas Koz silueta completa en calle Medellín" />
+          <div class="look-caption">
+            <span class="look-step">CALLE // MEDELLÍN</span>
+            <span>Caída Pesada que No Pierde Forma</span>
+          </div>
+        </div>
+
+        <div class="look-item">
+          <img src="assets/07_chompa_balaclava_provenza_reel.jpg" alt="Chompa Balaclava en Provenza de noche" />
+          <div class="look-caption">
+            <span class="look-step">NOCHE // PROVENZA</span>
+            <span>Chompa Balaclava 360g en Clima Frío</span>
+          </div>
+        </div>
+
+        <div class="look-item">
+          <img src="assets/01_hero_provenza.jpg" alt="Lucas Koz fundador Unicornio" />
+          <div class="look-caption">
+            <span class="look-step">DIRECCIÓN // @lucaskoz_</span>
+            <span>Lote 001 Auditado Prenda por Prenda</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ TÉCNICO -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-index">04 // PROTOCOLO DE ENTREGA</span>
+          <h2 class="section-title">PREGUNTAS DIRECTAS DE TALLER</h2>
+        </div>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-card">
+          <div class="faq-q">01. ¿CÓMO FUNCIONA EL APARTADO POR WHATSAPP?</div>
+          <p class="faq-a">
+            Al elegir tu prenda, color y talla arriba, tu pedido llega directo al WhatsApp del taller (<strong>+57 301 903 5576</strong>). Ahí te confirmamos disponibilidad inmediata del lote y coordinamos el despacho a tu dirección.
+          </p>
+        </div>
+
+        <div class="faq-card">
+          <div class="faq-q">02. ¿HACEN ENVÍOS EN MEDELLÍN Y TODA COLOMBIA?</div>
+          <p class="faq-a">
+            Sí. En Medellín y el Valle de Aburrá despachamos con mensajería rápida desde el taller. Para Bogotá, Cali, Barranquilla y el resto del país enviamos por transportadora certificada con guía de rastreo.
+          </p>
+        </div>
+
+        <div class="faq-card">
+          <div class="faq-q">03. ¿SE ENCOGE EL ALGODÓN DE 280G AL LAVAR?</div>
+          <p class="faq-a">
+            No. Nuestros rollos pasan por proceso de pre-encogimiento y compactado antes de entrar a la mesa de corte. Recomendamos lavar en agua fría y secar a la sombra para preservar el tono lavado por años.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong style="color:var(--text-chalk);">UNICORNIO MDE // DROP 001</strong> — Dirección de Taller: <a href="https://instagram.com/lucaskoz_" target="_blank" rel="noopener" style="color:var(--accent-amber);">@lucaskoz_</a> · WhatsApp Directo: <a href="https://wa.me/573019035576" target="_blank" rel="noopener" style="color:var(--text-chalk);">+57 301 903 5576</a>
+        </div>
+        <div class="eidolon-seal">
+          Una identidad diseñada por <strong>Éidolon Lab ∃</strong> // Genesis 01 · Medellín, Colombia
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP SHORTCUT -->
+  <a id="floating-wa-btn" href="https://wa.me/573019035576?text=Qu%C3%A9%20hubo%20Lucas%2C%20vengo%20de%20la%20web%20de%20Unicornio.%20Quiero%20consultar%20disponibilidad%20del%20Drop%20001." target="_blank" rel="noopener" class="floating-wa">
+    <span>● WHATSAPP TALLER</span>
+  </a>
+
+  <!-- INTERACTIVE CONFIGURATOR SCRIPT -->
+  <script>
+    const WHATSAPP_NUMBER = "573019035576";
+
+    const state = {
+      tee: {
+        name: "Camiseta Heavyweight 280g",
+        price: "$78.000 COP",
+        color: "Washed Black (Negro Lavado)",
+        size: "L"
+      },
+      hoodie: {
+        name: "Chompa Full-Zip Balaclava 360g",
+        price: "$130.000 COP (Preventa Lote 001)",
+        color: "Washed Charcoal Black (#202225)",
+        size: "L"
+      }
+    };
+
+    function switchImage(imgElementId, newSrc, thumbBtn) {
+      const imgEl = document.getElementById(imgElementId);
+      if (imgEl) {
+        imgEl.src = newSrc;
+      }
+      const parentThumbs = thumbBtn.parentElement.querySelectorAll('.thumb-btn');
+      parentThumbs.forEach(btn => btn.classList.remove('active'));
+      thumbBtn.classList.add('active');
+    }
+
+    function selectColor(productKey, btn) {
+      const colorVal = btn.getAttribute('data-color');
+      state[productKey].color = colorVal;
+
+      const container = document.getElementById(productKey + '-colors');
+      container.querySelectorAll('.color-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.getElementById(productKey + '-color-label').textContent = colorVal;
+      updateOrderLinks();
+    }
+
+    function selectSize(productKey, btn) {
+      const sizeVal = btn.getAttribute('data-size');
+      state[productKey].size = sizeVal;
+
+      const container = document.getElementById(productKey + '-sizes');
+      container.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const fitNote = productKey === 'tee' ? ' (Fit Oversized Estructurado)' : ' (Fit Boxy Pesado)';
+      document.getElementById(productKey + '-size-label').textContent = 'Talla ' + sizeVal + fitNote;
+      updateOrderLinks();
+    }
+
+    function updateOrderLinks() {
+      // Update Tee Summary & WhatsApp Link
+      const teeSummary = document.getElementById('tee-summary');
+      teeSummary.innerHTML = `RESUMEN: <strong>${state.tee.name}</strong> · ${state.tee.color} · Talla <strong>${state.tee.size}</strong> · <strong>$78.000 COP</strong>`;
+
+      const teeMsg = `Qué hubo Lucas, vengo de la web de Unicornio. Quiero apartar del Drop 001: ${state.tee.name} ($78.000 COP) — Color: ${state.tee.color} — Talla: ${state.tee.size}. ¿Me confirmas disponibilidad para entrega/envío?`;
+      document.getElementById('tee-wa-link').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(teeMsg)}`;
+
+      // Update Hoodie Summary & WhatsApp Link
+      const hoodieSummary = document.getElementById('hoodie-summary');
+      hoodieSummary.innerHTML = `RESUMEN: <strong>${state.hoodie.name}</strong> · ${state.hoodie.color} · Talla <strong>${state.hoodie.size}</strong> · <strong>$130.000 COP</strong>`;
+
+      const hoodieMsg = `Qué hubo Lucas, vengo de la web de Unicornio. Quiero reservar en preventa del Drop 001: ${state.hoodie.name} ($130.000 COP) — Color: ${state.hoodie.color} — Talla: ${state.hoodie.size}. ¿Me confirmas cómo aseguro mi cupo del lote?`;
+      document.getElementById('hoodie-wa-link').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(hoodieMsg)}`;
+
+      // Update Combo Link
+      const comboMsg = `Qué hubo Lucas, vengo de la web de Unicornio. Quiero apartar el COMBO DROP 001 COMPLETO ($198.000 COP): 1x Camiseta 280g (${state.tee.color}, Talla ${state.tee.size}) + 1x Chompa Balaclava 360g (${state.hoodie.color}, Talla ${state.hoodie.size}). ¿Me confirmas disponibilidad?`;
+      document.getElementById('combo-wa-link').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(comboMsg)}`;
+    }
+
+    // Initialize links on load
+    updateOrderLinks();
+  </script>
+</body>
+</html>

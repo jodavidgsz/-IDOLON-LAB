@@ -1,0 +1,43 @@
+# Cola de generación — Semana 2 (se lanza al reiniciarse la cuota)
+
+**Regla de Verita (Canon Estricto):** Cero accesorios (ni anillos, ni relojes), cero consumibles (ni tazas de café, ni termos), cero poses de descanso humano, solo sus 3 vestimentas minimalistas estilo Steve Jobs / Bill Gates joven (Look #1 cárdigan verde oliva sobre camisa salvia y camiseta oscura; Look #2 cuello tortuga café tostado o negro; Look #3 cuello redondo grafito mate; cero blazers). Incluir su capacidad de **proyectar diagramas y estadísticas holográficas desde sus ojos** como proyectores ópticos, manteniendo también sus tablets digitales transparentes.
+**Regla de Lucas:** Cero estudio musical. Solo taller de confección de Unicornio, gimnasio y lifestyle urbano en Medellín.
+
+Reglas generales: fotografía limpia (sin texto ni stickers), 9:16, máximo 6 imágenes por ráfaga, con una pausa entre ráfagas. Si sale un 429, se detiene y no se reintenta.
+
+## Ráfaga 1 (Prioridad Alta — Proyección Óptica desde los Ojos de Verita + Gym Lucas) — [COMPLETADA AL 100%]
+Verita (refs: `01_hero_oficina_va.jpg`):
+1. [✓] `verita_story_dia_proyeccion_ojos_tortuga.jpg`: **[DÍA]** En su oficina con luz de día y montañas de Medellín al fondo, Look #2 (cuello tortuga café tostado), manos mecánicas sin anillo, proyectando desde sus ojos azul hielo haces ópticos cian con un embudo 3D de conversión de citas flotando en el aire. *(Guardada en `Avatares/Verita/Stories/`)*
+2. [✓] `verita_story_dia_proyeccion_ojos_clinica.jpg`: **[DÍA]** En consultorio odontológico/estético moderno de día, Look #3 (suéter cuello redondo grafito mate), sin accesorios, proyectando desde sus ojos un diagrama holográfico de disponibilidad de agenda médica 24/7. *(Guardada en `Avatares/Verita/Stories/`)*
+3. [✓] `verita_story_noche_proyeccion_ojos_cardigan.jpg`: **[NOCHE]** En oficina nocturna con bokeh de Medellín, Look #1 (cárdigan verde oliva sobre camisa salvia y camiseta oscura), sin anillo ni café, proyectando desde sus ojos estadísticas holográficas de reservas nocturnas. *(Guardada en `Avatares/Verita/Stories/`)*
+
+Lucas (refs: `01_hero_provenza.jpg`, `04_cuerpo_completo_calle.jpg`, `21_story_taller_chompa_terminada_cierre.jpg`):
+4. [✓] `lucas_story_gym_macro_manos_tiza_straps.jpg`: Macro de manos con magnesio ajustando straps en barra olímpica pesada. *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+5. [✓] `lucas_story_gym_descanso_columna_termo.jpg`: Descansando junto a columna de concreto en el gym con esqueleto washed-black y micro-gafas. *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+6. [✓] `lucas_story_gym_salida_chompa_balaclava_lluvia.jpg`: Saliendo del gym bajo la lluvia en El Poblado con la Chompa Full-Zip Balaclava canónica cerrada por encima de la nariz y bordado blanco del unicornio encabritado estilo Polo en pecho izquierdo. *(Regenerada y guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+
+## Ráfaga 2 (Dossier Fotorrealista de la Chompa Balaclava + Verita B2B Sectores) — [COMPLETADA AL 100%]
+
+> **Corrección 28 Oct:** Las piezas 1-3 originales mostraban una chompa de "doble cuello" que solo tapa el cuello. **Fuera de canon** → movidas a `Avatares/Lucas_Unicornio/_Archivadas_Fuera_De_Canon/`. Producto único en foco: **Full-Zip Balaclava** (el cierre sube por encima de la nariz, 320-360g, bordado blanco de unicornio encabritado estilo Polo en pecho izquierdo).
+
+Lucas Koz (refs obligatorias de prenda: `Stories/04_story_miercoles_chompa_balaclava_rooftop.jpg`, `08_chompa_balaclava_detalle_carrusel.jpg`, `07_chompa_balaclava_provenza_reel.jpg`; rostro: `01_hero_provenza.jpg`):
+1. [✓] `lucas_balaclava_frontal_cerrada_calle.jpg`: **[FRENTE — MODO BALACLAVA HASTA LA NARIZ]** Plano medio-entero en acera de El Poblado, capucha puesta y el cierre único subido por encima de la nariz (tela lisa continua cubriendo boca y nariz; solo se ven los ojos y las micro-gafas). Franela 320-360g washed charcoal black, corte boxy drop-shoulder y bordado blanco de 4.5 cm en pecho izquierdo del unicornio de cuerpo entero parado en dos patas (estilo Polo). *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+2. [✓] `lucas_balaclava_espalda_lookbook_provenza.jpg`: **[ESPALDA — CAPUCHA BALACLAVA PUESTA]** De espaldas en Provenza con la capucha de doble capa puesta y cerrada al frente hasta encima de la nariz (visible en perfil 3/4), mostrando la espalda limpia de un solo lienzo en franela 320-360g y caída boxy. *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+3. [✓] `lucas_balaclava_taller_subiendo_cierre.jpg`: **[TALLER — SUBIENDO CIERRE A LA NARIZ]** Plano medio 3/4 en el taller de confección de Unicornio con Lucas subiendo el cierre metálico único sobre la boca y nariz, luciendo el bordado blanco del unicornio encabritado tipo Polo en el pecho izquierdo. *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+
+Verita (refs: `01_hero_oficina_va.jpg`):
+4. [✓] `verita_story_dia_hotel_boutique_spa.jpg`: **[DÍA / SPA & HOTEL]** En lobby bioclimático de un hotel boutique y spa en El Poblado, Look #2 (cuello tortuga café tostado), manos desnudas, proyectando desde sus ojos disponibilidad de suites y tratamientos en tiempo real. *(Guardada en `Avatares/Verita/Stories/`)*
+5. [✓] `verita_story_atardecer_rooftop_auditoria.jpg`: **[ATARDECER / GOLDEN HOUR]** En terraza rooftop minimalista con Medellín al atardecer, Look #1 (cárdigan verde oliva), proyectando desde sus ojos gráficos 3D de conversión de agenda médica. *(Guardada en `Avatares/Verita/Stories/`)*
+6. [✓] `verita_story_macro_mirada_optica_chip.jpg`: **[MACRO CLOSE-UP]** Macro cinematográfico del rostro sintético y ojos azul hielo de Verita emitiendo el haz óptico proyector, mostrando el acabado grafito mate de su piel y uniones mecánicas limpias. *(Guardada en `Avatares/Verita/Stories/`)*
+
+## Ráfaga 3 (Cierre de Vistas Canónicas Chompa Balaclava + Stories de Antonia Origen) — [COMPLETADA AL 100%]
+
+Lucas Koz — Chompa Full-Zip Balaclava Canónica (refs: `lucas_balaclava_frontal_cerrada_calle.jpg`, `07_chompa_balaclava_provenza_reel.jpg`, `01_hero_provenza.jpg`):
+1. [✓] `lucas_story_gym_salida_chompa_balaclava_lluvia.jpg` *(Regeneración Canónica 1:1)*: **[LLUVIA / GYM]** Saliendo del gym bajo la lluvia nocturna/tarde en El Poblado con la Chompa Full-Zip Balaclava cerrada por encima de la nariz (solo se ven ojos y micro-gafas), franela 320-360g washed charcoal con gotas de lluvia y bordado blanco de 4.5 cm del unicornio encabritado estilo Polo en el pecho izquierdo. *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+2. [✓] `lucas_balaclava_colgada_gancho_taller.jpg` *(Reemplazo canónico de `21_story_taller_chompa_terminada_cierre.jpg`)*: **[TALLER / EN GANCHO]** Lucas en el taller de Unicornio sosteniendo en un gancho de madera la Chompa Full-Zip Balaclava canónica terminada (una sola cremallera continua hasta la capucha con panel nasal, cero cuello interno separado y bordado blanco del unicornio parado en dos patas estilo Polo en el pecho izquierdo). *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+3. [✓] `lucas_balaclava_abierta_pecho_provenza.jpg`: **[CALLE / POSICIÓN C ABIERTA AL PECHO]** Lucas en Provenza con la Chompa Full-Zip Balaclava abierta a mitad del pecho sobre camiseta negra 280g (mostrando que no existe doble cuello interno, los dientes metálicos #8 recorriendo todo el borde de la capucha y el bordado blanco del unicornio estilo Polo en el pecho izquierdo). *(Guardada en `Avatares/Lucas_Unicornio/Stories/`)*
+
+Antonia — Repostería Casera & Café de Especialidad (refs: `Avatares/Antonia_Gastronomia/01_hero_artesanal.jpg`, `03_panaderia_masa_madre.jpg`, `06_macro_marca_nacimiento.jpg`):
+4. [✓] `antonia_story_desmoldando_torta_banano_nueces.jpg`: **[COCINA TALLER / TORTA CASERA]** Antonia en su cocina luminosa desmoldando una torta casera rústica de banano con nueces recién horneada sobre tabla de madera (vapor sutil, cero fondant, blusa de lino mantequilla y delantal de lino arena, lunar en cruz orgánica en pómulo derecho). *(Guardada en `Avatares/Antonia_Gastronomia/Stories/`)*
+5. [✓] `antonia_story_sirviendo_cafe_origen_algo.jpg`: **[EL ALGO ANTIOQUEÑO / V60]** Antonia sirviendo café de origen filtrado en V60 junto a una tajada gruesa de torta casera de zanahoria y especias en cerámica de El Carmen de Viboral. *(Guardada en `Avatares/Antonia_Gastronomia/Stories/`)*
+6. [✓] `antonia_story_empacando_pedido_torta_cafe.jpg`: **[PEDIDOS WHATSAPP / EMPAQUE]** Antonia empacando con cuidado una torta casera entera ($50k) y una bolsa kraft de café de especialidad de 250g con cinta de lino para entrega en Medellín. *(Guardada en `Avatares/Antonia_Gastronomia/Stories/`)*

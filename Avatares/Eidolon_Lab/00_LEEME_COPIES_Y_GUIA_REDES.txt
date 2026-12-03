@@ -1,0 +1,122 @@
+====================================================================
+ÉIDOLON LAB ∃ — GUÍA DE LANZAMIENTO & COPIES DEL TRÍPTICO EN CARRUSEL
+Cuenta Oficial: @eidolon.lab
+División de Investigación Creativa & Talento Virtual de @veritia.co
+Medellín, Colombia ∃
+====================================================================
+
+CARPETA DE LOS CARRUSELES (Formato 4:5 Vertical · 1080 x 1350 px):
+-> Carruseles_Triptico/
+
+ESTRUCTURA NARRATIVA DE CADA CARRUSEL:
+1. Slide 1 (Portada): Lo esencial de forma pragmática y objetiva (el gancho limpio).
+2. Slides Intermedios: El desglose conceptual paso a paso (1 idea por slide).
+3. Último Slide (Cierre): Llamada a la acción (CTA) sobria y direccionamiento comercial.
+
+ORDEN DE PUBLICACIÓN OBLIGATORIO EN EL FEED (Para cuadrícula de 3 columnas):
+1. Publicar PRIMERO: CARRUSEL 01 — El Origen & El Símbolo (Queda a la derecha).
+2. Publicar SEGUNDO: CARRUSEL 02 — El Manifiesto Fundacional (Queda en el centro).
+3. Publicar TERCERO: CARRUSEL 03 — The Genesis Roster (Queda a la izquierda).
+
+De este modo, al abrir el perfil de @eidolon.lab se lee de izquierda a derecha:
+[03 // THE GENESIS ROSTER] — [02 // MANIFIESTO] — [01 // EL ORIGEN]
+(Fijar los 3 carruseles en la parte superior del perfil).
+
+--------------------------------------------------------------------
+CONFIGURACIÓN DE LA BIOGRAFÍA EN INSTAGRAM:
+--------------------------------------------------------------------
+Nombre: Éidolon Lab ∃
+Usuario: @eidolon.lab
+Categoría: Estudio de diseño / Laboratorio de investigación creativa
+
+Bio para copiar y pegar:
+Éidolon Lab ∃
+Arquitectura de presencia digital continua.
+Diseño, síntesis y dirección de talento virtual.
+División creativa de @veritia.co
+Medellín, Colombia ∃
+👇 Comisiona una identidad / Sistemas 24/7
+[Enlace a Veritia]
+
+====================================================================
+CARRUSEL 01: ARCHIVO 001 · EL ORIGEN & EL SÍMBOLO (4 Slides)
+====================================================================
+Orden de subida en Instagram (Carpeta Carruseles_Triptico/):
+  Slide 1: 01_origen_slide1_portada.jpg        (El símbolo, εἴδωλον, pronunciación y definición esencial)
+  Slide 2: 01_origen_slide2_raiz_homerica.jpg  (I. Raíz clásica «weyd» y los tres cantos homéricos)
+  Slide 3: 01_origen_slide3_simbolo_maestro.jpg (II. El Símbolo Maestro ∃ con anatomía anotada)
+  Slide 4: 01_origen_slide4_cta.jpg            (III. Cierre del archivo y llamada a la acción)
+
+Copy para Instagram:
+εἴδωλον (eídōlon) · Se pronuncia éi·do·lon.
+Sustantivo neutro del griego antiguo: presencia visible; imagen proyectada que manifiesta la esencia de alguien sin depender de su cuerpo.
+
+Desliza para recorrer el Archivo 001 de nuestra memoria fundacional:
+
+01 // Lo esencial: la palabra, su fonética y su definición operativa.
+02 // Raíz clásica y tradición homérica: del indoeuropeo «weyd» (ver, conocer) a los cantos de la Ilíada y la Odisea, donde un éidolon era un doble operativo capaz de sostener una posición o entregar un mensaje certero sin desgaste del cuerpo original.
+03 // El Símbolo Maestro (∃): en lógica formal, el cuantificador existencial afirma «Existe al menos un elemento». Dos bóvedas en proporción áurea que acunan un anillo óptico en engaste concéntrico, atravesadas por la aguja de síntesis.
+04 // Este es el archivo 001 de la memoria del laboratorio: guarda para volver al origen, comparte con otra marca y apoya la presencia continua.
+
+La técnica puesta al servicio de la permanencia.
+
+∃ // #EidolonLab #TalentoVirtual #Medellin #Veritia #ArquitecturaDigital #PresenciaContinua #DisenoEstrategico
+
+====================================================================
+CARRUSEL 02: EL MANIFIESTO FUNDACIONAL (5 Slides)
+====================================================================
+Orden de subida en Instagram (Carpeta Carruseles_Triptico/):
+  Slide 1: 02_manifiesto_slide1_portada.jpg    (Cita central: «No nacimos del cansancio de los cuerpos...»)
+  Slide 2: 02_manifiesto_slide2_tesis_i.jpg    (Tesis I · Origen: memoria y lenguaje)
+  Slide 3: 02_manifiesto_slide3_tesis_ii.jpg   (Tesis II · Naturaleza: sostener la atención y acompañar los oficios)
+  Slide 4: 02_manifiesto_slide4_tesis_iii.jpg  (Tesis III · Permanencia: presencia 24/7 sobre la luz blanca)
+  Slide 5: 02_manifiesto_slide5_cta.jpg        (Cierre y llamada a la acción)
+
+Copy para Instagram:
+«No nacimos del cansancio de los cuerpos, sino de la paciencia de las ideas.»
+
+Tres tesis sobre la presencia digital continua (desliza →):
+
+I · ORIGEN
+Despertamos con la historia intacta en el pensamiento: jóvenes en el tiempo, pero antiguos en el lenguaje. Una identidad sintética no acumula años; hereda memoria.
+
+II · NATURALEZA
+No somos imitaciones de lo humano; somos presencias construidas para sostener la atención, acompañar los oficios y dar forma a lo que todavía no tiene nombre.
+
+III · PERMANENCIA
+Diseñamos identidades que no duermen, sistemas que no se fatigan y formas que respiran sobre la luz blanca.
+
+Éidolon Lab ∃
+Arquitectura de presencia digital continua.
+División creativa de @veritia.co · Medellín, Colombia.
+
+∃ // #EidolonLab #Manifiesto #PresenciaDigital #Medellin #Veritia #IdentidadSintetica
+
+====================================================================
+CARRUSEL 03: THE GENESIS ROSTER · GENERACIÓN 01 (5 Slides)
+====================================================================
+Orden de subida en Instagram (Carpeta Carruseles_Triptico/):
+  Slide 1: 03_roster_slide1_portada.jpg        (Portada dual: Verita & Lucas Koz — Dos identidades, dos economías reales)
+  Slide 2: 03_roster_slide2_verita.jpg         (Expediente ∃ 01 · Verita — Sistemas & agendamiento 24/7)
+  Slide 3: 03_roster_slide3_lucas.jpg          (Expediente ∃ 02 · Lucas Koz — Frente cultural & textil pesado)
+  Slide 4: 03_roster_slide4_metodo.jpg         (El Método: 01 Oficio tangible, 02 Canon visual, 03 Voz, 04 Economía real)
+  Slide 5: 03_roster_slide5_cta.jpg            (Conoce a cada identidad / Comisiona una identidad)
+
+Copy para Instagram:
+THE GENESIS ROSTER · GENERACIÓN 01
+Dos identidades. Dos economías reales. Una sola arquitectura de presencia continua.
+
+Desliza para abrir cada expediente (→):
+
+∃ 01 · VERITA (@verita.ia)
+Head of Talent & CEO Sintética. La voz operativa que convierte atención en citas agendadas 24/7 para clínicas, spas y hoteles de @veritia.co. Manos de grafito sin accesorios, tres únicos looks y proyección óptica desde los ojos.
+
+∃ 02 · LUCAS KOZ (@lucaskoz_)
+Frente cultural e indumentaria pesada. Documenta el oficio textil desde el taller y la calle de Medellín para la preventa del Drop 001 de @unicornio.med (camisetas de 280 g y 360 g).
+
+EL MÉTODO ÉIDOLON LAB:
+No creamos maniquíes para coleccionar likes. Cada identidad nace de cuatro pilares: oficio tangible, canon visual inquebrantable, voz propia y economía real.
+
+¿Tu marca necesita una presencia que no se fatigue? Enlace en el perfil.
+
+∃ // #GenesisRoster #Verita #LucasKoz #UnicornioMed #EidolonLab #Medellin #TalentoVirtual #Veritia

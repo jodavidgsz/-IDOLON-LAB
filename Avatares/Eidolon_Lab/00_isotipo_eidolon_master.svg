@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="titanioGrad" x1="-120" y1="-130" x2="120" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#585C66"/>
+      <stop offset="50%" stop-color="#3A3D45"/>
+      <stop offset="100%" stop-color="#24262C"/>
+    </linearGradient>
+    <linearGradient id="lilaGrad" x1="-140" y1="0" x2="155" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6E608B"/>
+      <stop offset="55%" stop-color="#8E82A8"/>
+      <stop offset="100%" stop-color="#B9ADD4"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3.5" stdDeviation="4.5" flood-color="#14151A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- ÉIDOLON LAB MASTER ISOTYPE (ENGASTE CONCÉNTRICO DE PRECISIÓN) -->
+  <g id="eidolon-isotype" filter="url(#softShadow)">
+    <!-- Franja Superior en Bóveda Áurea acunando el anillo concéntricamente -->
+    <path fill="url(#titanioGrad)" d="
+      M -94 -88
+      A 128 128 0 0 1 124 0
+      L 109 0
+      A 21 21 0 0 0 67 -6
+      L -126 -6
+      M 67 -6
+      A 104 104 0 0 0 -94 -88
+      Z
+    "/>
+    <!-- Franja Inferior en Bóveda Áurea acunando el anillo concéntricamente -->
+    <path fill="url(#titanioGrad)" d="
+      M -94 88
+      A 128 128 0 0 0 124 0
+      L 109 0
+      A 21 21 0 0 1 67 6
+      L -126 6
+      M 67 6
+      A 104 104 0 0 1 -94 88
+      Z
+    "/>
+    <!-- Anillo Hueco de Precisión Óptica en Lila Espectral -->
+    <circle cx="88" cy="0" r="13.5" stroke="url(#lilaGrad)" stroke-width="7" fill="none"/>
+    <!-- Aguja Óptica Horizontal (Eje de Síntesis) entrando y saliendo del anillo -->
+    <path fill="url(#lilaGrad)" d="
+      M -126 0
+      Q -20 -14 67 -4.5
+      L 67 4.5
+      Q -20 14 -126 0
+      Z
+    "/>
+    <path fill="url(#lilaGrad)" d="
+      M 109 -4
+      L 148 0
+      L 109 4
+      Z
+    "/>
+  </g>
+</svg>

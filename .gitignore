@@ -1,0 +1,16 @@
+# Secretos y estado local (NUNCA subir el token a GitHub)
+Telegram_Bot_Eidolon/.env
+Telegram_Bot_Eidolon/.bot_eidolon.lock
+Telegram_Bot_Eidolon/bot_eidolon.log*
+
+# Python y temporales
+__pycache__/
+*.py[cod]
+*.tmp
+~$*.xlsx
+
+# Carpetas archivadas / material descartado que no usa el bot en la nube
+Avatares/**/_Archivadas*/
+Avatares/**/_Archivadas*
+Avatares/**/Sin_Texto_Cruda/
+historico_estrategia/

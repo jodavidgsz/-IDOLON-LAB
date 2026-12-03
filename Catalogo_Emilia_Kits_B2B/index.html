@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMILIA PAZ // Catálogo Corporativo de Velas Botánicas — Fin de Año 2026</title>
+  <meta name="description" content="Kits de regalo corporativo con alma. Velas botánicas de cera de soya 100% natural vertidas a mano en vidrio ámbar. Personalizadas con el logo de tu empresa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #faf8f5;
+      --bg-white: #ffffff;
+      --bg-card: #f4f0e8;
+      --text-espresso: #201e1b;
+      --text-muted: #6e6b65;
+      --accent-amber: #b87b31;
+      --accent-amber-light: #f5ebe0;
+      --accent-sage: #6a7c68;
+      --border-sand: #e6dfd3;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-espresso);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 80px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* TOP HEADER */
+    .catalog-header {
+      padding: 48px 0 32px;
+      text-align: center;
+      border-bottom: 1px solid var(--border-sand);
+      background: var(--bg-white);
+    }
+
+    .brand-eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .catalog-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--text-espresso);
+      margin-bottom: 14px;
+    }
+
+    .catalog-subtitle {
+      font-size: clamp(1rem, 1.3vw, 1.15rem);
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: 0 auto 20px;
+      font-weight: 400;
+    }
+
+    .season-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-amber-light);
+      color: var(--accent-amber);
+      padding: 6px 16px;
+      border-radius: 99px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    /* MANIFIESTO CONCEPTUAL */
+    .concept-section {
+      padding: 56px 0 40px;
+    }
+
+    .concept-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-sand);
+      border-radius: 16px;
+      padding: clamp(28px, 4vw, 44px);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .concept-text h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+
+    .concept-text p {
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-size: 0.98rem;
+    }
+
+    .concept-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill-item {
+      background: var(--bg-card);
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-espresso);
+    }
+
+    .concept-img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    /* KITS GRID */
+    .kits-section {
+      padding: 40px 0 60px;
+    }
+
+    .section-headline {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .section-headline h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 600;
+    }
+
+    .section-headline p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .kits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .kit-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-sand);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .kit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px rgba(32, 30, 27, 0.06);
+    }
+
+    .kit-card.featured {
+      border-color: var(--accent-amber);
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: var(--accent-amber);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 99px;
+      z-index: 10;
+    }
+
+    .kit-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .kit-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .kit-tier {
+      font-size: 0.76rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent-amber);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .kit-name {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .kit-price {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+      margin-bottom: 4px;
+    }
+
+    .kit-min {
+      font-size: 0.8rem;
+      color: var(--accent-sage);
+      font-weight: 600;
+      margin-bottom: 18px;
+      display: block;
+    }
+
+    .kit-includes {
+      list-style: none;
+      margin-bottom: 24px;
+      border-top: 1px solid var(--border-sand);
+      padding-top: 16px;
+    }
+
+    .kit-includes li {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 9px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .kit-includes li strong {
+      color: var(--text-espresso);
+    }
+
+    .btn-quote {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 20px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      background: var(--text-espresso);
+      color: var(--bg-cream);
+      transition: background 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-quote:hover {
+      background: var(--accent-amber);
+    }
+
+    /* AROMATERAPIA & PERSONALIZACIÓN */
+    .details-section {
+      padding: 40px 0;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .detail-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-sand);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    .detail-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .detail-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .aroma-item {
+      background: var(--bg-card);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .aroma-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text-espresso);
+    }
+
+    .aroma-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* POLÍTICAS DE ENTREGA */
+    .policy-box {
+      margin-top: 32px;
+      background: #f1ede5;
+      border: 1px dashed var(--accent-amber);
+      border-radius: 14px;
+      padding: 24px 28px;
+    }
+
+    .policy-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--accent-amber);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .policy-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--text-espresso);
+    }
+
+    /* CTA FINAL */
+    .cta-banner {
+      margin-top: 60px;
+      background: var(--text-espresso);
+      color: var(--bg-cream);
+      border-radius: 20px;
+      padding: clamp(36px, 5vw, 60px);
+      text-align: center;
+    }
+
+    .cta-banner h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      margin-bottom: 14px;
+    }
+
+    .cta-banner p {
+      color: #bfb9b0;
+      max-width: 580px;
+      margin: 0 auto 28px;
+      font-size: 1.05rem;
+    }
+
+    .btn-wa-large {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25d366;
+      color: #0c1a10;
+      font-weight: 700;
+      padding: 16px 32px;
+      border-radius: 99px;
+      font-size: 1rem;
+      transition: transform 0.2s ease;
+    }
+
+    .btn-wa-large:hover {
+      transform: scale(1.03);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 900px) {
+      .concept-card {
+        grid-template-columns: 1fr;
+      }
+      .kits-grid {
+        grid-template-columns: 1fr;
+      }
+      .details-grid {
+        grid-template-columns: 1fr;
+      }
+      .policy-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="catalog-header">
+    <div class="container">
+      <span class="brand-eyebrow">EMILIA PAZ // BOTÁNICA &amp; SERENIDAD</span>
+      <h1 class="catalog-title">El Regalo Corporativo con Alma</h1>
+      <p class="catalog-subtitle">
+        Velas botánicas de cera de soya 100% natural vertidas a mano en vidrio ámbar. Una pausa de bienestar real para tus clientes y equipo en este fin de año.
+      </p>
+      <div class="season-badge">
+        <span>●</span>
+        <span>TEMPORADA EMPRESARIAL NOVIEMBRE – DICIEMBRE 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- CONCEPTO -->
+    <section class="concept-section">
+      <div class="concept-card">
+        <div class="concept-text">
+          <h2>Transforma la ancheta tradicional en una pausa consciente</h2>
+          <p>
+            La mayoría de regalos corporativos de fin de año se olvidan en una semana. Nuestras velas botánicas están diseñadas para quedarse en las salas, dormitorios y oficinas de quienes más valoras, llenando sus espacios con aromas naturales que inspiran gratitud y claridad.
+          </p>
+          <div class="concept-pills">
+            <span class="pill-item">🌿 100% Cera de Soya Natural</span>
+            <span class="pill-item">✨ Sin Parafinas ni Toxinas</span>
+            <span class="pill-item">🕯️ Frascos Vidrio Ámbar Reutilizables</span>
+            <span class="pill-item">🏷️ Personalizado con tu Logo</span>
+          </div>
+        </div>
+        <img src="assets/08_cajas_regalo_corporativo_reel.jpg" alt="Kits corporativos de velas botánicas" class="concept-img" />
+      </div>
+    </section>
+
+    <!-- LOS 3 KITS CORPORATIVOS -->
+    <section class="kits-section">
+      <div class="section-headline">
+        <span class="brand-eyebrow">PROPUESTA COMERCIAL</span>
+        <h3>Nuestros 3 Niveles de Kits Corporativos</h3>
+        <p>Precios especiales por volumen para empresas de Medellín y toda Colombia.</p>
+      </div>
+
+      <div class="kits-grid">
+        <!-- KIT 01 -->
+        <article class="kit-card">
+          <img src="assets/03_caja_regalo_corporativo.jpg" alt="Kit Serenidad Esencial" class="kit-image" />
+          <div class="kit-body">
+            <div>
+              <span class="kit-tier">OPCIÓN 01 // ACCESO</span>
+              <h4 class="kit-name">Kit Serenidad Esencial</h4>
+              <div class="kit-price">$45.000 COP</div>
+              <span class="kit-min">Pedido mínimo: 15 unidades</span>
+              <ul class="kit-includes">
+                <li><span>✓</span> <strong>1 Vela Botánica Ámbar (200g):</strong> Aroma a elección (Canela Cálida o Hierbabuena Fresca).</li>
+                <li><span>✓</span> <strong>Empaque Kraft Personalizado:</strong> Faja rígida con el logo oficial de tu empresa.</li>
+                <li><span>✓</span> <strong>Tarjeta de Dedicatoria:</strong> Mensaje institucional de gratitud de fin de año.</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/573019035576?text=Hola%20Emilia%2C%20vengo%20del%20cat%C3%A1logo%20corporativo.%20Quiero%20cotizar%20el%20Kit%20Serenidad%20Esencial%20(%2445.000)%20para%20mi%20empresa." target="_blank" rel="noopener" class="btn-quote">
+              <span>COTIZAR ESTE KIT</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- KIT 02 (DESTACADO) -->
+        <article class="kit-card featured">
+          <span class="popular-tag">EL MÁS SOLICITADO</span>
+          <img src="assets/09_bodegon_producto_duo_ambar.jpg" alt="Kit Dúo Armonía" class="kit-image" />
+          <div class="kit-body">
+            <div>
+              <span class="kit-tier">OPCIÓN 02 // RECOMENDADO</span>
+              <h4 class="kit-name">Kit Dúo Armonía</h4>
+              <div class="kit-price" style="color:var(--accent-amber);">$85.000 COP</div>
+              <span class="kit-min">Pedido mínimo: 10 unidades</span>
+              <ul class="kit-includes">
+                <li><span>✓</span> <strong>2 Velas Botánicas Ámbar (200g c/u):</strong> El dúo perfecto (Canela Dulce + Hierbabuena).</li>
+                <li><span>✓</span> <strong>Frasco de Cerillos Largos:</strong> Botellita de fósforos elegantes con raspador integrado.</li>
+                <li><span>✓</span> <strong>Caja Rígida Premium:</strong> Acabado arena o negro con cinta de tela y sello en lacre.</li>
+                <li><span>✓</span> <strong>Faja &amp; Tarjeta con Logo:</strong> Personalización corporativa completa.</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/573019035576?text=Hola%20Emilia%2C%20vengo%20del%20cat%C3%A1logo%20corporativo.%20Quiero%20cotizar%20el%20Kit%20D%C3%BAo%20Armon%C3%ADa%20(%2485.000)%20para%20mi%20empresa." target="_blank" rel="noopener" class="btn-quote" style="background:var(--accent-amber);">
+              <span>COTIZAR ESTE KIT</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- KIT 03 (VIP) -->
+        <article class="kit-card">
+          <img src="assets/10_carrusel_slide4_macro_lacre_tarjeta.jpg" alt="Cofre Ejecutivo Zen VIP" class="kit-image" />
+          <div class="kit-body">
+            <div>
+              <span class="kit-tier">OPCIÓN 03 // LÍNEA VIP</span>
+              <h4 class="kit-name">Cofre Ejecutivo Zen</h4>
+              <div class="kit-price">$135.000 COP</div>
+              <span class="kit-min">Pedido mínimo: 5 unidades</span>
+              <ul class="kit-includes">
+                <li><span>✓</span> <strong>Dúo de Velas Ámbar (200g c/u):</strong> Aromaterapia completa de cera de soya.</li>
+                <li><span>✓</span> <strong>Apagavelas Metálico Dorado:</strong> Herramienta de latón satinado de lujo.</li>
+                <li><span>✓</span> <strong>Base de Madera Noble:</strong> Grabada en láser con la marca de tu compañía.</li>
+                <li><span>✓</span> <strong>Cofre de Pino con Tapa Corrediza:</strong> Empaque artesanal de colección.</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/573019035576?text=Hola%20Emilia%2C%20vengo%20del%20cat%C3%A1logo%20corporativo.%20Quiero%20cotizar%20el%20Cofre%20Ejecutivo%20Zen%20VIP%20(%24135.000)%20para%20mi%20empresa." target="_blank" rel="noopener" class="btn-quote">
+              <span>COTIZAR ESTE KIT</span>
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DETALLES: AROMAS Y PERSONALIZACIÓN -->
+    <section class="details-section">
+      <div class="details-grid">
+        <div class="detail-card">
+          <h4>Aromaterapia Botánica Oficial</h4>
+          <p>Utilizamos aceites botánicos puros que no saturan los espacios y acompañan las rutinas diarias:</p>
+          <div class="aroma-item">
+            <div class="aroma-name">🕯️ Canela Dulce &amp; Especias Cálidas</div>
+            <div class="aroma-desc">Aroma a hogar, calidez invernal, bienvenida y prosperidad para el nuevo año.</div>
+          </div>
+          <div class="aroma-item">
+            <div class="aroma-name">🌿 Hierbabuena Fresca &amp; Eucalipto</div>
+            <div class="aroma-desc">Claridad mental, renovación de energía y ligereza para el espacio de trabajo.</div>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <h4>Personalización Corporativa</h4>
+          <p>Cuidamos cada detalle visual para que el regalo represente fielmente el nivel de tu compañía:</p>
+          <ul style="list-style:none; display:grid; gap:10px; font-size:0.9rem; color:var(--text-muted);">
+            <li><strong>• Tu Logo en Alta Definición:</strong> Impreso en la faja perimetral de cada caja.</li>
+            <li><strong>• Mensaje de tu Dirección General:</strong> Tarjeta interna con la dedicatoria oficial de la empresa.</li>
+            <li><strong>• Sellado Artesanal:</strong> Cinta de tela de algodón y sello en lacre botánico (según kit).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- POLÍTICA Y LOGÍSTICA -->
+      <div class="policy-box">
+        <div class="policy-title">// Condiciones Comerciales &amp; Logística de Entrega</div>
+        <div class="policy-list">
+          <div>
+            <strong>1. Esquema de Pago Seguro:</strong><br />
+            50% de anticipo para separar cupo y comprar insumos; 50% contra entrega.
+          </div>
+          <div>
+            <strong>2. Tiempos de Fabricación:</strong><br />
+            8 a 12 días hábiles según volumen para garantizar vertido artesanal.
+          </div>
+          <div>
+            <strong>3. Cobertura:</strong><br />
+            Entregas directas en Medellín y despachos asegurados a toda Colombia.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER DE CIERRE -->
+    <section class="cta-banner">
+      <h2>Asegura el lote corporativo de tu empresa</h2>
+      <p>
+        Para preservar el vertido a mano y el control de calidad, cerramos agenda al completar 10 empresas aliadas para esta temporada de fin de año.
+      </p>
+      <a href="https://wa.me/573019035576?text=Hola%20Emilia%2C%20quiero%20separar%20el%20cupo%20de%20kits%20corporativos%20para%20mi%20empresa.%20%C2%BFMe%20compartes%20disponibilidad%3F" target="_blank" rel="noopener" class="btn-wa-large">
+        <span>HABLAR DIRECTO CON EMILIA POR WHATSAPP</span>
+        <span>→</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Emilia Paz (@emiliapaz.zen)</strong> · Velas Botánicas de Cera de Soya · WhatsApp: +57 301 903 5576</p>
+      <p style="margin-top:6px; opacity:0.75;">Una identidad diseñada por <strong>Éidolon Lab ∃</strong> // Genesis 01 · Medellín, Colombia</p>
+    </div>
+  </footer>
+
+</body>
+</html>
