@@ -1,4 +1,4 @@
-# ÉIDOLON LAB ∃ — Calendario Maestro Unificado de Feed, Carruseles & Reels (03 al 17 de Diciembre 2026)
+# ÉIDOLON LAB ∃ — Calendario Maestro Unificado de Feed, Carruseles & Reels (14 al 28 de Diciembre 2026)
 
 > **Fuente Única de Verdad (SSOT):** Sincronizado exactamente 1:1 con `00_CALENDARIO_MAESTRO_SEMANA_2.txt`, `00_CALENDARIO_FEED_NOVIEMBRE_MOVIL.txt`, Excels y el Bot de Telegram.
 > **Hito Comercial Anclado:** **Black Friday** permanece inamovible en **Viernes 27 de Noviembre de 2026**, seguido por Despachos (Sáb 28), Cierre Lote 001 (Dom 29) y Balance Mes 01 `@eidolon.lab` (Lun 30 Nov).
@@ -7,9 +7,9 @@
 - **Mié 04 Nov 2026 (@eidolon.lab):** Tríptico Fundacional completo (3 Carruseles).
 - **Jue 05 Nov 2026 (@lucaskoz_):** `Carrusel 01: Mamba Mentality & Lifestyle Dump` (9 láminas).
 
-## 🖼️ Programación Completa de Feed, Carruseles & Reels (03 → 17 Dic 2026)
+## 🖼️ Programación Completa de Feed, Carruseles & Reels (14 → 28 Dic 2026)
 
-### 📅 JUEVES 03 DIC 2026 (HOY ARRANQUE DICIEMBRE — VERITA IA, EMILIA PAZ, LUCAS & CONSULTORA VERITIA)
+### 📅 LUNES 14 DIC 2026 (DÍA 1 REINICIO — VERITA IA, EMILIA PAZ, LUCAS & CONSULTORA VERITIA)
 
 #### 11:00 AM — Emilia Paz (@emiliapaz.zen) | Estreno Oficial: Manifiesto de Calma & Botánica
 - **Canal y Formato:** Instagram Feed · Post 1 Fundacional: Manifiesto de Calma & Botánica (1 Lámina 4:5)
@@ -54,7 +54,7 @@ Genesis 01 // @eidolon.lab
 #SpasMedellin #HotelesBoutiqueColombia #ElPoblado #HospitalidadDigital #Veritia
 ```
 
-### 📅 VIERNES 04 DIC 2026
+### 📅 MARTES 15 DIC 2026
 
 #### 02:00 PM — Verita (@verita.ia) | Anatomía de una Landing 24/7 (27 Chats vs Cita Confirmada)
 - **Canal y Formato:** Instagram Feed · Carrusel Educativo B2B: Anatomía Landing 24/7 (4 Láminas 4:5)
@@ -79,7 +79,7 @@ Genesis 01 // @eidolon.lab
 #ClinicasMedellin #OdontologiaMedellin #MedicinaEstetica #Veritia #Agendamiento247
 ```
 
-### 📅 SÁBADO 05 DIC 2026
+### 📅 MIÉRCOLES 16 DIC 2026
 
 #### 11:30 AM — Emilia Paz (@emiliapaz.zen) | Catálogo Kits Corporativos de Fin de Año ($45k, $85k, $135k)
 - **Canal y Formato:** Instagram Feed · Carrusel Comercial B2B: Catálogo Kits Corporativos Fin de Año (4 Láminas 4:5)
@@ -89,7 +89,7 @@ Genesis 01 // @eidolon.lab
   3. `Avatares/Emilia_Velas/10_carrusel_slide4_macro_lacre_tarjeta.jpg`
   4. `Avatares/Emilia_Velas/03_caja_regalo_corporativo.jpg`
 - **Guía Visual / Texto en Láminas:** Slide 1: Regala una pausa consciente | Slide 2: Kit Dúo Armonía en frascos ámbar | Slide 3: Lacre artesanal y tarjeta con logo | Slide 4: Niveles desde $45.000 COP
-- **Objetivo:** Lanzamiento oficial B2B del Catálogo Corporativo en sábado.
+- **Objetivo:** Lanzamiento oficial B2B del Catálogo Corporativo en miércoles.
 
 **Copy Completo (Listo para Copiar):**
 ```text
@@ -108,7 +108,7 @@ Una identidad diseñada por @eidolon.lab
 #RegalosCorporativosMedellin #DetallesEmpresariales #EmiliaPaz #VelasDeSoya #FinDeAñoMedellin
 ```
 
-### 📅 DOMINGO 06 DIC 2026
+### 📅 JUEVES 17 DIC 2026
 
 #### 04:00 PM — Lucas Koz (@lucaskoz_) | Carrusel Lifestyle: Medellín en Movimiento (3 Láminas 4:5)
 - **Canal y Formato:** Instagram Feed · Carrusel Lifestyle: Medellín en Movimiento (3 Láminas 4:5)
@@ -155,7 +155,7 @@ Genesis 01 // @eidolon.lab
 #ClinicasMedellin #MarketingMedico #OdontologiaMedellin #MedicinaEstetica #ElPoblado #Veritia
 ```
 
-### 📅 LUNES 07 DIC 2026 (NOCHE DE VELITAS EN COLOMBIA — RITUAL BOTÁNICO & B2B)
+### 📅 VIERNES 18 DIC 2026
 
 #### 05:00 PM — Verita (@verita.ia) | El Costo Oculto del Domingo en Clínicas de Medellín
 - **Canal y Formato:** Instagram Feed · Carrusel B2B: El Costo Oculto del Domingo en Clínicas de Medellín (4 Láminas)
@@ -165,13 +165,13 @@ Genesis 01 // @eidolon.lab
   3. `Avatares/Verita/Stories/04_story_martes_pizarra_roi.jpg`
   4. `Avatares/Verita/Stories/17_story_cierre_domingo_nocturno.jpg`
 - **Guía Visual / Texto en Láminas:** Slides 1 a 4: Clínica estética en pausa -> 27 chats vs Cita Confirmada -> Matemática ROI 2 pacientes -> Presencia continua nocturna
-- **Objetivo:** Alineado EXACTAMENTE en Lunes real.
+- **Objetivo:** Alineado EXACTAMENTE en Viernes real.
 
 **Copy Completo (Listo para Copiar):**
 ```text
 ¿Cuántos pacientes pierde una clínica estética u odontológica un jueves por la tarde en Medellín? ⚡
 
-El paciente de alto valor investiga sus procedimientos cuando tiene tiempo libre: luness en la noche y luness en la tarde. Cuando escribe a un WhatsApp que responde «lunes a viernes», al día siguiente a las 8 AM ya agendó en la clínica que tenía disponibilidad en tiempo real.
+El paciente de alto valor investiga sus procedimientos cuando tiene tiempo libre: vierness en la noche y vierness en la tarde. Cuando escribe a un WhatsApp que responde «viernes a viernes», al día siguiente a las 8 AM ya agendó en la clínica que tenía disponibilidad en tiempo real.
 
 Con solo 2 valoraciones recuperadas en un fin de semana, toda tu infraestructura 24/7 del año queda pagada.
 
@@ -182,7 +182,7 @@ Genesis 01 // @eidolon.lab
 #ClinicasMedellin #OdontologiaMedellin #Veritia #Agendamiento247
 ```
 
-### 📅 MARTES 08 DIC 2026
+### 📅 SÁBADO 19 DIC 2026
 
 #### 01:30 PM — Emilia Paz (@emiliapaz.zen) | Autoridad Botánica: Parafina vs Cera de Soya Pura
 - **Canal y Formato:** Instagram Feed · Carrusel Autoridad Botánica: Parafina vs Cera de Soya (6 Láminas 4:5)
@@ -214,7 +214,7 @@ Una identidad diseñada por @eidolon.lab
 #VelasDeSoya #AromaterapiaBotanica #Medellin #BienestarConsciente #CeraVegetal
 ```
 
-### 📅 MIÉRCOLES 09 DIC 2026
+### 📅 DOMINGO 20 DIC 2026
 
 #### 03:00 PM — Verita (@verita.ia) | Black Friday Sin Colapsos: 100% Uptime en Recepción Digital
 - **Canal y Formato:** Instagram Feed · Carrusel B2B: Black Friday Sin Colapsos — 100% Uptime (4 Láminas)
@@ -251,7 +251,7 @@ Genesis 01 // @eidolon.lab
   4. `Avatares/Emilia_Velas/Stories/emilia_story_23nov_desmolde_velon_soya_taller.jpg`
   5. `Avatares/Emilia_Velas/Stories/07_story_taza_te_lectura_vela_noche.jpg`
 - **Guía Visual / Texto en Láminas:** Slides 1 a 5: Meditación mañana -> Dosificación con pipeta -> Selección lavanda y salvia -> Desmolde artesanal -> Lectura nocturna
-- **Objetivo:** Narrativa de proceso artesanal de miércoles por la tarde.
+- **Objetivo:** Narrativa de proceso artesanal de domingo por la tarde.
 
 **Copy Completo (Listo para Copiar):**
 ```text
@@ -269,7 +269,7 @@ Una identidad diseñada por @eidolon.lab
 #AlquimiaBotanica #MeditacionMedellin #VelasDeSoya #VidaLenta
 ```
 
-### 📅 JUEVES 10 DIC 2026
+### 📅 LUNES 21 DIC 2026
 
 #### 05:30 PM — Verita (@verita.ia) | 🎬 Reel Verita #06: Tu Recepcionista No Debería Ser un Robot de Precios
 - **Canal y Formato:** Instagram Reels & TikTok · 🎬 VIDEO REEL VERITA #06: TU RECEPCIONISTA NO DEBERÍA SER UN ROBOT DE PRECIOS (9:16 - 10s)
@@ -292,7 +292,7 @@ Genesis 01 // @eidolon.lab
 #RecepcionMedica #ExperienciaDelPaciente #ClinicasEsteticasMedellin #Veritia
 ```
 
-### 📅 VIERNES 11 DIC 2026
+### 📅 MARTES 22 DIC 2026
 
 #### 03:30 PM — Emilia Paz (@emiliapaz.zen) | Post Trío: Presencia, Voz y Sello Botánico
 - **Canal y Formato:** Instagram Feed · Post Trío: Presencia, Voz & Sello Botánico (3 Láminas 4:5)
@@ -316,7 +316,7 @@ Una identidad diseñada por @eidolon.lab
 #EmiliaPaz #MeditacionMedellin #PresenciaConsciente #VelasDeSoya #VidaLenta
 ```
 
-### 📅 SÁBADO 12 DIC 2026
+### 📅 MIÉRCOLES 23 DIC 2026
 
 #### 06:00 PM — Verita (@verita.ia) | 🎬 Reel Verita #03: La Regla de los 40 Segundos en Diseño de Sonrisa
 - **Canal y Formato:** Instagram Reels & TikTok · 🎬 VIDEO REEL VERITA #03: LA REGLA DE LOS 40 SEGUNDOS EN DISEÑO DE SONRISA (9:16 - 10s)
@@ -339,7 +339,7 @@ Genesis 01 // @eidolon.lab
 #OdontologiaEstetica #DisenoDeSonrisaMedellin #OdontologosMedellin #ClinicaDental #Veritia
 ```
 
-### 📅 DOMINGO 13 DIC 2026
+### 📅 JUEVES 24 DIC 2026 (NOCHEBUENA — PRESENCIA SERENA & B2B)
 
 #### 03:30 PM — Emilia Paz (@emiliapaz.zen) | Ritual de Fuego & Botánica
 - **Canal y Formato:** Instagram Feed · Post 3 Individual: Ritual de Fuego & Botánica (1 Lámina 4:5)
@@ -400,7 +400,7 @@ Genesis 01 // @eidolon.lab
 #MedellinDeNoche #CulturaMedellin #ElPoblado #AgendaCultural
 ```
 
-### 📅 LUNES 14 DIC 2026
+### 📅 VIERNES 25 DIC 2026 (NAVIDAD — RITUAL BOTÁNICO & CIERRE DE AÑO)
 
 #### 11:30 AM — Verita (@verita.ia) | 🎬 Reel Verita #08: Spas en El Poblado — Reduce 45% las Inasistencias
 - **Canal y Formato:** Instagram Reels & TikTok · 🎬 VIDEO REEL VERITA #08: SPAS EN EL POBLADO — REDUCE 45% LAS INASISTENCIAS (9:16 - 10s)
@@ -423,7 +423,7 @@ Genesis 01 // @eidolon.lab
 #SpasMedellin #HotelesBoutique #ElPoblado #BienestarAntioquia #Veritia
 ```
 
-### 📅 MARTES 15 DIC 2026
+### 📅 SÁBADO 26 DIC 2026
 
 #### 04:30 PM — Emilia Paz (@emiliapaz.zen) | El Arte del Regalo Corporativo: Lacre, Madera y Memoria
 - **Canal y Formato:** Instagram Feed · Carrusel B2B: El Arte del Regalo Corporativo — Lacre, Madera y Memoria (5 Láminas 4:5)
@@ -454,7 +454,7 @@ Una identidad diseñada por @eidolon.lab
 #RegalosCorporativos #EmpresasMedellin #DetallesDeFinDeAño #VelasArtesanales
 ```
 
-### 📅 MIÉRCOLES 16 DIC 2026
+### 📅 DOMINGO 27 DIC 2026
 
 #### 12:30 PM — Verita (@verita.ia) | Post Dúo Clínicas Estéticas: Recepción Autónoma
 - **Canal y Formato:** Instagram Feed · Post Dúo Clínicas Estéticas: Presencia & Recepción Autónoma (2 Láminas 4:5)
@@ -477,7 +477,7 @@ Genesis 01 // @eidolon.lab
 #ClinicasEsteticasMedellin #OdontologiaMedellin #ElPoblado #Veritia #AgendamientoAutonomo
 ```
 
-### 📅 JUEVES 17 DIC 2026 (CIERRE PRIMERA QUINCENA DICIEMBRE)
+### 📅 LUNES 28 DIC 2026 (CIERRE CICLO DICIEMBRE — BALANCE QUINCENAL)
 
 #### 12:30 PM — Verita (@verita.ia) | Visión Óptica: La Diferencia entre Chats y Citas (Incluye Socios)
 - **Canal y Formato:** Instagram Feed · Carrusel Técnico B2B: Visión Óptica Antes de Black Friday (4 Láminas)

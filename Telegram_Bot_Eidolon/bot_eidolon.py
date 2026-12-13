@@ -92,8 +92,8 @@ ALLOWED_USER_IDS = {
 }
 
 VALID_REMINDER_MODES = ("matutino", "horario", "ambos", "apagado")
-_raw_mode = os.getenv("REMINDER_MODE", "matutino").strip().lower()
-REMINDER_MODE = _raw_mode if _raw_mode in VALID_REMINDER_MODES else "matutino"
+_raw_mode = os.getenv("REMINDER_MODE", "ambos").strip().lower()
+REMINDER_MODE = _raw_mode if _raw_mode in VALID_REMINDER_MODES else "ambos"
 
 try:
     MORNING_BRIEF_HOUR = max(0, min(23, int(os.getenv("MORNING_BRIEF_HOUR", "8").strip())))
@@ -101,9 +101,9 @@ except ValueError:
     MORNING_BRIEF_HOUR = 8
 
 try:
-    REMINDER_CHECK_INTERVAL = max(60, int(os.getenv("REMINDER_CHECK_INTERVAL", "600").strip()))
+    REMINDER_CHECK_INTERVAL = max(60, int(os.getenv("REMINDER_CHECK_INTERVAL", "180").strip()))
 except ValueError:
-    REMINDER_CHECK_INTERVAL = 600
+    REMINDER_CHECK_INTERVAL = 180
 
 BOT_TIMEZONE = os.getenv("BOT_TIMEZONE", "America/Bogota").strip() or "America/Bogota"
 try:
@@ -471,7 +471,7 @@ async def start_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         f"⚡ *Comandos Rápidos:*\n"
         f"• `/hoy` — Ver todo lo que corresponde publicar hoy y descargar sus fotos.\n"
         f"• `/manana` — Ver el cronograma de mañana.\n"
-        f"• `/dia 07` — Consultar cualquier día de diciembre (del 03 al 17).\n"
+        f"• `/dia 14` — Consultar cualquier día de diciembre (del 14 al 28).\n"
         f"• `/recordatorios` y `/proximo` — Ver estado de alertas automáticas.\n"
         f"• `/alertas <matutino|horario|ambos|apagado>` — Cambiar o pausar recordatorios.\n"
         f"• `/foto <nombre>` — Recibir cualquier imagen en alta calidad.\n"
@@ -1015,7 +1015,7 @@ async def reminder_daemon(app: Application) -> None:
                         if ev_key in NOTIFIED_EVENTS:
                             continue
                         ev_minutes = ev.hour * 60 + ev.minute
-                        if now_minutes >= ev_minutes and (now_minutes - ev_minutes) <= 15:
+                        if -5 <= (now_minutes - ev_minutes) <= 20:
                             NOTIFIED_EVENTS.add(ev_key)
                             save_notified_events()
                             logger.info(f"Disparando recordatorio puntual: {ev.header}")
